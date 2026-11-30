@@ -21,7 +21,7 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">The Balance Board Game (Android app <code>com.omriarbel.balanceboard</code>) · Developer: omriarbel · Effective 26 October 2026</p>
+<p class="meta">The Balance Board Game (Android app <code>com.omriarbel.balanceboard</code>) · Developer: omriarbel · Effective 30 November 2026</p>
 
 <p>The Balance Board Game is a game played with a phone lying on a balance board. You can play without an account. This policy explains what data the app handles and why. "We" means the developer, omriarbel.</p>
 
@@ -34,14 +34,17 @@
   <tr><th>Data</th><th>Purpose</th></tr>
   <tr><td>A random installation ID, created by the app when it is first opened (not derived from your device, your phone number or any advertising ID)</td><td>Counting how many installations use the game and whether players come back</td></tr>
   <tr><td>When the app is opened and closed, and how long it is in use</td><td>Understanding how long and how often the game is played</td></tr>
-  <tr><td>Game rounds: when each starts and ends, whether it was finished, its score, the number of targets hit and the points for each, and the active playing time</td><td>Understanding game difficulty and quality</td></tr>
+  <tr><td>Game rounds: when each starts and ends, whether it was finished, its score, the number of targets hit and the points for each, and the active playing time; for each target its size, position, how long it took and how it ended</td><td>Understanding game difficulty and quality</td></tr>
+  <tr><td>Settings you change in the game (board sensitivity, difficulty), finishing a calibration, and opening and closing the "How to ride" guide</td><td>Finding out whether the setup and the guide help players</td></tr>
+  <tr><td>Slope runs: the difficulty and board sensitivity chosen, how long the board setup before a run took, distance, coins, power-ups, pauses, and for each life lost the time, distance, side of the slope and speed</td><td>Finding where runs get too hard and whether the board controls work for everyone</td></tr>
   <tr><td>How long the first board-placement check takes</td><td>Improving the setup instructions</td></tr>
   <tr><td>Account events: signing in (and whether by email, code or Google), creating, signing out of and deleting an account</td><td>Understanding how accounts are used</td></tr>
   <tr><td>App version, platform (Android) and your device's time-zone offset from UTC (not your location)</td><td>Comparing releases and seeing what time of day people play</td></tr>
+  <tr><td>Your phone's manufacturer and model (for example "samsung SM-A546B") and its Android version (for example "14"). These are shared by many phones and do not identify you or your phone</td><td>Motion sensors differ between phones: finding phones on which the board controls work less well</td></tr>
   <tr><td>Your account identifier, only while you are signed in</td><td>Linking usage to your account, so it can be deleted with it</td></tr>
 </table>
 <p>We do not collect your location, contacts, motion-sensor readings, email address or username in usage data. Nobody but us can read usage data; it is never shown to other players.</p>
-<p><strong>How long we keep it:</strong> usage records are grouped into app sessions (one period of using the app). About once a month we delete, by hand, every app session that has had no activity for 12 months, together with its game rounds and events. Usage records are therefore kept for at most 13 months after the session they belong to was last active.</p>
+<p><strong>How long we keep it:</strong> usage records are deleted automatically, every day, in steps: the individual usage events after 30 days; the records of each game round and Slope run after 90 days; app sessions and the day-by-day history of each installation after 12 months. We also keep daily totals for the whole game (for example, how many rounds were played on a day and how their scores were spread). These totals contain no installation ID or account and cannot be linked to anyone, so we keep them.</p>
 <p><strong>You can turn this off at any time:</strong> on the main menu, tap <strong>Privacy</strong>, then switch off <strong>Share usage statistics</strong>. The app then stops recording usage data on your phone and removes the records it has not sent yet. It also asks our server to delete the usage data already sent from your phone: everything recorded without an account, and everything recorded while signed in to the account you are signed in to at that moment. Usage data recorded on your phone while signed in to a different account is not deleted by the switch; it is deleted when that account is deleted. If you are offline, the app keeps retrying the deletion until it succeeds. If you turn the switch back on later, the app starts with a new random installation ID, so new records are not linked to the deleted ones.</p>
 
 <h2>Data we collect if you create an account</h2>
@@ -54,9 +57,10 @@
   <tr><td>Username</td><td>Your name on the leaderboard</td><td>Yes</td></tr>
   <tr><td>Country (optional)</td><td>A flag next to your name on the leaderboard</td><td>Yes</td></tr>
   <tr><td>Personal best score, your leaderboard rank, and the time you set your best</td><td>Leaderboard ranking</td><td>Yes. The score and rank are shown in the app; the time is included in the public leaderboard data</td></tr>
+  <tr><td>Player rank: the scores and finishing times of your last 3 rounds, and the middle of those 3 scores (your rank score)</td><td>Showing your player rank (Rookie to G.O.A.T.)</td><td>Your rank and rank score: yes, shown as stars and in the public leaderboard data. The scores and times of your last 3 rounds: no</td></tr>
   <tr><td>Account identifier (a random ID) and the time you created your leaderboard profile</td><td>Linking your profile to your login; keeping the leaderboard consistent</td><td>Yes, in the public leaderboard data (not shown as text in the app)</td></tr>
 </table>
-<p>The leaderboard is public: anyone using the app, or reading the leaderboard data the app downloads, can see the username, country, personal best and rank of every account with a profile, and can also read its account identifier, the time its best was set and the time its profile was created. The account identifier is a random code that does not reveal your email address or anything else about you. Your email address, password, Google account details and usage data are never visible to other users.</p>
+<p>The leaderboard is public: anyone using the app, or reading the leaderboard data the app downloads, can see the username, country, personal best, leaderboard position and player rank of every account with a profile, and can also read its account identifier, the time its best was set and the time its profile was created. The account identifier is a random code that does not reveal your email address or anything else about you. Your email address, password, Google account details and usage data are never visible to other users.</p>
 <p>Like any online service, our backend provider records technical data such as IP addresses in its service logs to operate and secure the service.</p>
 
 <h2>Service providers</h2>
@@ -67,9 +71,9 @@
 
 <h2>Retention and deletion</h2>
 <p>Your account data is kept until you delete your account. You can delete it at any time in the app: open the menu, tap your avatar, then <strong>Delete account</strong> and <strong>Delete permanently</strong>.</p>
-<p><strong>Deleted immediately from our database:</strong> your login (email address, and your hashed password or the link to your Google account, with the Google account details), username, country, personal best and leaderboard entry, and all usage data linked to your account. That is every app session in which you were signed in, including the parts of that session before you signed in or after you signed out, with its game rounds and events. The app also removes your account's usage records still waiting on your phone, and starts using a new random installation ID.</p>
+<p><strong>Deleted immediately from our database:</strong> your login (email address, and your hashed password or the link to your Google account, with the Google account details), username, country, personal best, player rank with the scores of your last rounds, and leaderboard entry, and all usage data linked to your account. That is every app session in which you were signed in, including the parts of that session before you signed in or after you signed out, with its game rounds and events. The app also removes your account's usage records still waiting on your phone, and starts using a new random installation ID.</p>
 <p><strong>Copies:</strong> our provider's service logs (which include IP addresses) and any database backups are deleted within 7 days.</p>
-<p><strong>Not deleted with your account:</strong> usage records from app sessions in which you were never signed in (for example, play before you created your account). They are not linked to any account, and after an in-app deletion the app no longer uses their installation ID. Because nothing links them to you, we cannot find them to delete them early; they are deleted with all other usage data, at most 13 months after their last activity. To delete them as well, switch off <strong>Share usage statistics</strong> while you are still signed in, before you delete your account.</p>
+<p><strong>Not deleted with your account:</strong> usage records from app sessions in which you were never signed in (for example, play before you created your account). They are not linked to any account, and after an in-app deletion the app no longer uses their installation ID. Because nothing links them to you, we cannot find them to delete them early; they are deleted with all other usage data, at most 12 months after their last activity. To delete them as well, switch off <strong>Share usage statistics</strong> while you are still signed in, before you delete your account.</p>
 <p><strong>Signing out:</strong> usage records recorded while you were signed in that could not be uploaded when you signed out (for example, because you were offline) are deleted from your phone, so they never reach us without your account.</p>
 <p>You can also request deletion without the app: see <a href="delete-account.html">Delete your account</a>. Uninstalling the app removes everything it stored on your phone, including its installation ID and any records not yet uploaded.</p>
 
